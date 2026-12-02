@@ -17,7 +17,7 @@
     "April",
     "May"
   ],
-  "lastUpdated": "2026-12-01T13:57:32.355427+00:00",
+  "lastUpdated": "2026-12-02T01:10:51.749146+00:00",
   "years": {
     "26-27": {
       "August": {
@@ -85,6 +85,40 @@
           "BSC": 17,
           "BSO": 13,
           "RB": 10
+        },
+        "flagged": false
+      },
+      "December": {
+        "district": 0,
+        "schools": [
+          5,
+          16,
+          9,
+          3
+        ],
+        "categories": {
+          "BAP": 0,
+          "BESO": 0,
+          "BSC": 0,
+          "BSO": 0,
+          "RB": 0
+        },
+        "flagged": false
+      },
+      "January": {
+        "district": 0,
+        "schools": [
+          5,
+          16,
+          9,
+          3
+        ],
+        "categories": {
+          "BAP": 0,
+          "BESO": 0,
+          "BSC": 0,
+          "BSO": 0,
+          "RB": 0
         },
         "flagged": false
       }
